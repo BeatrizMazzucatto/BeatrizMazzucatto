@@ -1,40 +1,42 @@
-# Olá, eu sou a Beatriz Mazzucatto! 👋
+# Hi, I'm Beatriz Mazzucatto! 👋
 
-Estudante de **Engenharia de Computação** no IFSP • Estagiária no **Banco Bradesco** • São Paulo, SP
-
----
-
-## Sobre mim
-
-Sou apaixonada por tecnologia e desenvolvimento de software. Atualmente curso Engenharia de Computação no Instituto Federal de São Paulo (IFSP – Guarulhos), onde tive a oportunidade de atuar como bolsista no **Laboratório Oficinas 4.0**, prestando suporte técnico a projetos de eletrônica, programação e automação.
-
-No **Banco Bradesco**, trabalho como estagiária na área de Parametrização de Cartões de Crédito, utilizando sistemas como Extra-B2K, ServiceNow e Fidelity. Também tenho experiência com projetos eletrônicos e AutoCAD pela Intellitech Comercial.
-
-Além do trabalho, desenvolvo projetos pessoais voltados para web e mobile, com foco em **TypeScript, React e Node.js**. Tenho outros projetos em desenvolvimento que em breve serão publicados aqui!
+**Computer Engineering Student** at IFSP • **Intern at Banco Bradesco** • São Paulo, Brazil
 
 ---
 
-## 🚀 Projetos em Destaque
+## About Me
+
+I'm passionate about technology and software development. I'm currently studying Computer Engineering at the Federal Institute of São Paulo (IFSP – Guarulhos), where I had the opportunity to work as a teaching assistant at the **Oficinas 4.0 Laboratory**, providing technical support for projects in electronics, programming, and automation.
+
+At **Banco Bradesco**, I work as an intern in the Credit Card Parametrization area, using systems such as Extra-B2K, ServiceNow, and Fidelity. I also have experience with electronic projects and AutoCAD at Intellitech Comercial.
+
+Outside of work, I develop personal projects focused on web and mobile, with an emphasis on **TypeScript, React, and Node.js**. I have other projects currently in development that will be published here soon!
+
+---
+
+## 🚀 Featured Projects
 
 ### 💳 [Finly](https://github.com/BeatrizMazzucatto/Finly)
-Aplicativo de carteira de finanças digitais desenvolvido na disciplina de **Dispositivos Móveis** do IFSP. Pode ser usado individualmente ou em conjunto com outras pessoas. Projeto em grupo onde atuo como **Scrum Master**, gerenciando o desenvolvimento ágil da equipe.
-> TypeScript • Mobile • Metodologias Ágeis • Scrum
+A digital finance wallet app developed for the **Mobile Devices** course at IFSP. It can be used individually or collaboratively. This is a group project where I serve as **Scrum Master**, managing the team's agile development process.
+> TypeScript • Mobile • Agile Methodologies • Scrum
 
 ### 🎮 [Pokédex](https://github.com/BeatrizMazzucatto/pokedex)
-Aplicação que consome a PokéAPI para listar e exibir informações dos Pokémons.
+An application that consumes the PokéAPI to list and display Pokémon information.
 > TypeScript
 
-### ⚛️ [Desafio React](https://github.com/BeatrizMazzucatto/desafio-react)
-Desafio prático de desenvolvimento com React.
+### ⚛️ [React Challenge](https://github.com/BeatrizMazzucatto/desafio-react)
+A hands-on React development challenge.
 > JavaScript • React
 
-### 📘 [Exercícios TypeScript](https://github.com/BeatrizMazzucatto/exercicios-typescript)
-Repositório de estudos e exercícios para aprofundamento em TypeScript.
+### 📘 [TypeScript Exercises](https://github.com/BeatrizMazzucatto/exercicios-typescript)
+A study repository with exercises for deepening TypeScript knowledge.
 > TypeScript
+
+> 🔒 More projects are currently in development and will be published soon!
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Technologies & Tools
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -49,16 +51,16 @@ Repositório de estudos e exercícios para aprofundamento em TypeScript.
 
 ---
 
-## 📚 Formação
+## 📚 Education & Courses
 
-- 🎓 **Engenharia de Computação** — IFSP (2023 – 2027)
-- 📊 Dashboards Incríveis – Excel & Power BI | Motim Educação
-- 👁️ Visão Computacional em Aplicações Automotivas (MOBIIA) | FIT
-- 🐧 Primeiros Passos no Linux | Ocean
+- 🎓 **B.Eng. in Computer Engineering** — IFSP (2023 – 2027)
+- 📊 Amazing Dashboards – Excel & Power BI | Motim Educação
+- 👁️ Computer Vision in Automotive Applications (MOBIIA) | FIT
+- 🐧 First Steps in Linux | Ocean
 
 ---
 
-## 📫 Contato
+## 📫 Get in Touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/beatriz-mazzucatto-seabra)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:beatrizmazzucatto@gmail.com)
